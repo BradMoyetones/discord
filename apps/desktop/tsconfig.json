@@ -1,0 +1,5 @@
+{
+  "files": [],
+  "extends": "../../tsconfig.json",
+  "references": [{ "path": "./tsconfig.node.json" }, { "path": "./tsconfig.web.json" }]
+}

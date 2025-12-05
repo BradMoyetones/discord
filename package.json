@@ -1,0 +1,26 @@
+{
+  "name": "discord",
+  "version": "1.0.0",
+  "description": "This is a example monorepo of Discord",
+  "main": "index.js",
+  "keywords": [
+    "discord"
+  ],
+  "author": "Brad Moyetones",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@9.12.3",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:web": "turbo run dev --filter=web",
+    "dev:desktop": "turbo run dev --filter=desktop",
+    "build": "turbo run build",
+    "lint": "turbo run lint"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "turbo": "^2.6.3",
+    "typescript": "^5.9.3"
+  }
+}
