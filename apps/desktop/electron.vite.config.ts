@@ -12,7 +12,11 @@ export default defineConfig({
   renderer: {
     resolve: {
       alias: {
-        '@renderer': resolve('src/renderer/src')
+        '@': resolve('src/renderer/src'),
+
+        '@discord/ui': resolve('../../packages/ui'),
+        '@discord/core': resolve('../../packages/core'),
+        '@discord/config': resolve('../../packages/config')
       }
     },
     plugins: [react()]

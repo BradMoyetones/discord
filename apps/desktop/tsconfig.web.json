@@ -11,9 +11,13 @@
     "jsx": "react-jsx",
     "baseUrl": ".",
     "paths": {
-      "@renderer/*": [
+      "@/*": [
         "src/renderer/src/*"
-      ]
+      ],
+
+      "@discord/ui/*": ["../../packages/ui/*"],
+      "@discord/core/*": ["../../packages/core/*"],
+      "@discord/config/*": ["../../packages/config/*"]
     }
   }
 }
