@@ -5,14 +5,30 @@
 ## 🛠️ Tecnologías Clave
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-Black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Electron-1994B6?style=for-the-badge&logo=Electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-Black?style=for-the-badge&logo=shadcn%2Fui&logoColor=white" alt="shadcn/ui" />
-  <img src="https://img.shields.io/badge/Turbo-6B7280?style=for-the-badge&logo=turborepo&logoColor=white" alt="Turborepo" />
-  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm" />
-  <img src="https://img.shields.io/badge/Drizzle%20ORM-C22378?style=for-the-badge&logo=drizzle&logoColor=white" alt="Drizzle ORM (Próximamente)" />
+    <a href="https://nextjs.org/" target="_blank">
+        <img src="https://img.shields.io/badge/Next.js-Black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+    </a>
+    <a href="https://www.electronjs.org/" target="_blank">
+        <img src="https://img.shields.io/badge/Electron-1994B6?style=for-the-badge&logo=Electron&logoColor=white" alt="Electron" />
+    </a>
+    <a href="https://www.typescriptlang.org/" target="_blank">
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    </a>
+    <a href="https://tailwindcss.com/" target="_blank">
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    </a>
+    <a href="https://ui.shadcn.com/" target="_blank">
+        <img src="https://img.shields.io/badge/shadcn%2Fui-Black?style=for-the-badge&logo=shadcn%2Fui&logoColor=white" alt="shadcn/ui" />
+    </a>
+    <a href="https://turbo.build/repo/docs" target="_blank">
+        <img src="https://img.shields.io/badge/Turbo-6B7280?style=for-the-badge&logo=turborepo&logoColor=white" alt="Turborepo" />
+    </a>
+    <a href="https://pnpm.io/" target="_blank">
+        <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm" />
+    </a>
+    <a href="https://orm.drizzle.team/" target="_blank">
+        <img src="https://img.shields.io/badge/Drizzle%20ORM-C22378?style=for-the-badge&logo=drizzle&logoColor=white" alt="Drizzle ORM (Próximamente)" />
+    </a>
 </p>
 
 ---
